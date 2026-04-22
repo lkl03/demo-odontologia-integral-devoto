@@ -1,2 +1,7 @@
-# demo-odontologia-integral-devoto
-Demo web para Odontología Integral Devoto — diseñada por eterlab.
+# Odontología Integral Devoto
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
